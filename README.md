@@ -4,7 +4,7 @@
 Computer & Systems Engineering, Alexandria University. Based in Alexandria, Egypt 🇪🇬
 
 - 🔭 Currently building a **RAG service over PDFs** (Qdrant + Spring AI) and a **Redis-compatible server** in Node.js
-- 🌱 Preparing for the **AWS Certified Cloud Practitioner (CLF-C02)**
+- 🌱 Preparing for the **AWS Solution Arcitect Associate (AWS-SAA)**
 - 🏆 3rd place — **Dell Hactrick 2024**, AI-based misinformation detection
 - 💬 Ask me about Spring Boot, REST API design, JWT/OAuth2, Docker, or SQL schema design
 - 📫 Reach me on LinkedIn ↓
